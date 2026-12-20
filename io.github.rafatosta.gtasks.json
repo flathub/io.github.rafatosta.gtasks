@@ -43,8 +43,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/rafatosta/gtasks.git",
-                    "tag": "v0.1.1",
-                    "commit": "937c9878601a9a13886b02d79d5fb0d27d1f540f"
+                    "tag": "v0.1.2",
+                    "commit": "067465f9a2e1b5fc45f3cd672c8ca7baa9a053a2"
                 }
             ]
         }
